@@ -15,7 +15,8 @@ android {
         versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField("String", "SERVER_URL", "\"http://10.0.2.2:3000\"")
+                buildConfigField("String", "SERVER_URL", "\"https://indian-classic-rummy-voice-chat.onrender.com\"")
+                
     }
 
     buildTypes {
